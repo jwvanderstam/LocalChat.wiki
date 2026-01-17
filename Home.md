@@ -1,3 +1,5 @@
+Improvement Feedback Template
+
 ---
 name: "Improvement Feedback"
 about: "Structured feedback for enhancing LocalChat"
