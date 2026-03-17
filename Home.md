@@ -34,3 +34,6 @@ Instead of sending your data to someone else’s server, LocalChat ingests and i
 - A platform to learn from and extend: swap models, tweak retrieval, add tools, and adapt it to your own workflows.
 
 If you are interested in modern Python, RAG architectures, or building fully local AI assistants, this repository is both a learning resource and a solid starting point for your own sovereign chatbot.
+
+
+Feel free to contribute via the feedback form and keep track of releases via this wiki
