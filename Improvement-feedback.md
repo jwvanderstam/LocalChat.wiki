@@ -1,4 +1,4 @@
-Improvement Feedback Template
+Improvement Feedback Template, please use this if you want something
 
 ---
 name: "Improvement Feedback"
