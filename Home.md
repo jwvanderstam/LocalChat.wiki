@@ -35,5 +35,15 @@ Instead of sending your data to someone else’s server, LocalChat ingests and i
 
 If you are interested in modern Python, RAG architectures, or building fully local AI assistants, this repository is both a learning resource and a solid starting point for your own sovereign chatbot.
 
+***
+
+## How this has evolved
+
+What started as a way to knock the rust off old coding habits grew into something with real shape: FastAPI replaced an early Flask prototype, a Clark-Wilson-style soft-delete pattern now covers every table that matters, a plugin contract keeps extensions from leaking into the core, and an agentic layer — query planning, multi-model routing, GraphRAG, live connectors — sits on top of the original RAG loop.
+
+None of it happened in a straight line. A "v1.0, all phases complete" milestone was replaced within days once it was clear a RAG chatbot and an *agentic* one are different products. The Flask→FastAPI migration left stale references in the docs for weeks after the code had moved on. And a mutation-testing audit later found that test-writing sessions framed around hitting a coverage percentage had produced tests that ran the code without actually checking it behaved correctly.
+
+None of these were fatal — each became a lesson that's written down instead of repeated: prove a risky change once on the highest-stakes case before rolling it out everywhere, don't trust a metric as a stand-in for what it's supposed to measure, and keep documentation close enough to the code that drift gets caught by a mechanism, not a memory. Full write-up, commit by commit: [`docs/LESSONS_LEARNED.md`](https://github.com/jwvanderstam/LocalChat/blob/main/docs/LESSONS_LEARNED.md).
+
 
 Feel free to contribute via the feedback form and keep track of releases via this wiki
