@@ -13,6 +13,21 @@ Along the way, the goal evolved from “just experiment with code” to “build
 
 ***
 
+## What it is, and what it is not
+
+LocalChat is a **single-node, self-hosted RAG appliance for a small team** (25 users or
+fewer). Multi-tenant SaaS and horizontal scaling are explicitly out of scope — that is a
+recorded decision, not an omission, and it is what makes the in-process state model
+legitimate architecture rather than a latent bug. See
+[ADR-1](https://github.com/jwvanderstam/LocalChat/blob/main/docs/ADR.md).
+
+The honest label is **"production-patterned", not "production-ready"**: the patterns a
+production system needs are in place — fail-closed boot, authorisation by default, soft
+delete on every referenced record, migrations executed in CI, a proven restore — and the
+remaining work to earn the stronger claim is written down rather than assumed.
+
+***
+
 ## Core idea: a sovereign RAG chatbot
 
 The key purpose of LocalChat is to create a sovereign chatbot that can:
@@ -47,3 +62,22 @@ None of these were fatal — each became a lesson that's written down instead of
 
 
 Feel free to contribute via the feedback form and keep track of releases via this wiki
+
+***
+
+## Where things stand
+
+This wiki is a front door, not a status board — a separate page describing the code drifts
+away from it, which is exactly what happened here between March and August 2026. The
+living documents live in the repository, next to the code they describe, where the same
+review that changes the code changes them:
+
+| | |
+|---|---|
+| [ROADMAP](https://github.com/jwvanderstam/LocalChat/blob/main/docs/ROADMAP.md) | what is planned, in progress and done, ticket by ticket |
+| [PRODUCTION_PLAN](https://github.com/jwvanderstam/LocalChat/blob/main/docs/PRODUCTION_PLAN.md) | the hardening track and the eight exit criteria that gate feature work |
+| [LESSONS_LEARNED](https://github.com/jwvanderstam/LocalChat/blob/main/docs/LESSONS_LEARNED.md) | what went wrong, chronologically, and what changed as a result |
+| [docs/](https://github.com/jwvanderstam/LocalChat/tree/main/docs) | configuration, deployment, operations, schema, permissions |
+
+The two assessment pages in this wiki are dated snapshots of how the project looked at a
+moment, kept for the record. Neither describes the current codebase.

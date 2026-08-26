@@ -1,5 +1,21 @@
 # March 2026 Release Assessment
 
+> **Historical snapshot — March 2026. This does not describe the current codebase.**
+>
+> It assesses a **Flask** application: an app factory in `src/app_factory.py`, blueprints,
+> `scoring.py`. None of those exist any more. The application was migrated to FastAPI
+> (routers in `src/routes_fastapi/`, `create_app()` in `src/app_fastapi.py`), and a CI
+> check now fails the build if anything under `src/` imports Flask at all.
+>
+> Its conclusion — that the project could "confidently run in a small team or SMB
+> setting" — was also retired. [ADR-1](https://github.com/jwvanderstam/LocalChat/blob/main/docs/ADR.md)
+> scopes the product to a single-node appliance for 25 users or fewer, and
+> [PRODUCTION_PLAN](https://github.com/jwvanderstam/LocalChat/blob/main/docs/PRODUCTION_PLAN.md)
+> lists the eight conditions that must hold before a production claim is made at all.
+>
+> Kept because a record of what was believed at the time is worth more than a page
+> quietly edited to look prescient.
+
 LocalChat has reached a level where it can confidently run in a small team or SMB setting. The remaining work is mainly in deployment, operational hardening, and a few developer‑experience refinements.
 
 ## Architecture and design

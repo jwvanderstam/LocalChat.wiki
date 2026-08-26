@@ -1,5 +1,18 @@
 # August 2026: From Coverage to Confidence
 
+> **Dated snapshot — 8-19 August 2026. Its figures have since moved.**
+>
+> The test and coverage numbers below (2,693 collected, 2,579 fast, 79.7%) were accurate
+> when written. As of 26 August 2026 the suite is **2,993 collected, 2,894 in the fast
+> suite, 80.7% coverage**, and several things this page describes as recent are now
+> several sprints back. The current state lives in
+> [ROADMAP](https://github.com/jwvanderstam/LocalChat/blob/main/docs/ROADMAP.md) and
+> [PRODUCTION_PLAN](https://github.com/jwvanderstam/LocalChat/blob/main/docs/PRODUCTION_PLAN.md).
+>
+> Its framing of "production-ready" also predates
+> [ADR-1](https://github.com/jwvanderstam/LocalChat/blob/main/docs/ADR.md), which retired
+> that claim in favour of "production-patterned, hardening toward v3.0".
+
 *Synthesis based on the README and commit history (Aug 8-19, 2026) — not official project copy, so read the framing as one outside read on where things stand.*
 
 Since the March assessment, the biggest shift isn't a new feature — it's what "done" means. The March report measured code health mostly by presence: type hints, ~1,000 tests, 79% coverage, SonarCloud clean. The last two weeks attacked a harder question: do the tests that exist actually catch bugs?
