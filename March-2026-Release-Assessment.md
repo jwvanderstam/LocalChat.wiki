@@ -15,6 +15,19 @@
 >
 > Kept because a record of what was believed at the time is worth more than a page
 > quietly edited to look prescient.
+>
+> **One of its recommendations was built, and became this project's worst security flag.**
+> The "Security and developer experience polish" section below suggests a demo mode that
+> "disables authentication and web search for single-user local setups, reducing the risk
+> of misconfiguring production with development defaults." `DEMO_MODE` was built two days
+> later, on 19 March. It disabled *authorisation* when the thing it meant to limit was
+> *reachability*, so one `.env` copied to a networked host exposed every route including
+> the 27 admin ones — the exact misconfiguration it was introduced to prevent. The
+> "suppresses web search" half was never implemented, only written in the comment. SEC-1
+> deleted it on 7 August 2026, 141 days later. Full write-up:
+> [LESSONS_LEARNED ch. 19](https://github.com/jwvanderstam/LocalChat/blob/main/docs/LESSONS_LEARNED.md#19-a-recommendation-taken-literally-became-the-only-bypass-reachable-in-production).
+>
+> The recommendation is left in place below, unedited. It is the evidence for the lesson.
 
 LocalChat has reached a level where it can confidently run in a small team or SMB setting. The remaining work is mainly in deployment, operational hardening, and a few developer‑experience refinements.
 

@@ -61,7 +61,7 @@ None of it happened in a straight line. A "v1.0, all phases complete" milestone 
 None of these were fatal — each became a lesson that's written down instead of repeated: prove a risky change once on the highest-stakes case before rolling it out everywhere, don't trust a metric as a stand-in for what it's supposed to measure, and keep documentation close enough to the code that drift gets caught by a mechanism, not a memory. Full write-up, commit by commit: [`docs/LESSONS_LEARNED.md`](https://github.com/jwvanderstam/LocalChat/blob/main/docs/LESSONS_LEARNED.md).
 
 
-Feel free to contribute via the feedback form and keep track of releases via this wiki
+Feel free to contribute via the [improvement feedback form](https://github.com/jwvanderstam/LocalChat/issues/new?template=improvement.md), and keep track of releases via [CHANGELOG.md](https://github.com/jwvanderstam/LocalChat/blob/main/CHANGELOG.md)
 
 ***
 

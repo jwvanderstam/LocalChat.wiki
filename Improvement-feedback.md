@@ -1,60 +1,19 @@
-Improvement Feedback Template, please use this if you want something
+# Improvement feedback
 
----
-name: "Improvement Feedback"
-about: "Structured feedback for enhancing LocalChat"
-title: "[Feedback] Suggested Improvements"
-labels: enhancement, documentation, performance, security
-assignees: jwvanderstam
----
+The feedback template used to live on this page. It is now a **GitHub issue form**, where
+it actually works:
 
-## ✅ Summary
-Briefly describe the improvement or feedback area.
+### → [Open an improvement feedback issue](https://github.com/jwvanderstam/LocalChat/issues/new?template=improvement.md)
 
----
+The template on this page was a GitHub issue template pasted into a wiki page. Issue
+templates carry YAML front-matter — `name`, `about`, `labels`, `assignees` — which GitHub
+renders only under `.github/ISSUE_TEMPLATE/`. On a wiki page it is body text, so the form
+set no labels, assigned nobody, and had to be copied by hand into a blank issue. It now
+lives at
+[`.github/ISSUE_TEMPLATE/improvement.md`](https://github.com/jwvanderstam/LocalChat/blob/main/.github/ISSUE_TEMPLATE/improvement.md).
 
-## 🔍 Category
-Select one or more:
-- [ ] Architecture & Design
-- [ ] Documentation
-- [ ] Feature Completeness
-- [ ] Code Quality & Maintainability
-- [ ] Performance & Scalability
-- [ ] Security & Privacy
-- [ ] User Experience (UX)
-
----
-
-## ✅ Current State
-Describe the current implementation or behavior.
-
----
-
-## ⚠️ Issues / Gaps
-List the problems or limitations observed.
-
----
-
-## 💡 Recommendations
-Provide actionable suggestions for improvement.
-
----
-
-## 📚 References
-(Optional) Add links to docs, benchmarks, or related issues.
-
----
-
-## ✅ Priority
-- [ ] High
-- [ ] Medium
-- [ ] Low
-
----
-
-## ✅ Checklist
-- [ ] Documentation updated
-- [ ] Tests added/updated
-- [ ] Code quality verified
-- [ ] Performance tested
-- [ ] Security reviewed
+One request the form makes, and the reason for it: **if a recommendation would relax a
+security control, say which layer it acts on** — reachability, authentication, or
+authorisation. This project has one clear instance of that going wrong, and it started on
+this wiki. See
+[LESSONS_LEARNED ch. 19](https://github.com/jwvanderstam/LocalChat/blob/main/docs/LESSONS_LEARNED.md#19-a-recommendation-taken-literally-became-the-only-bypass-reachable-in-production).
