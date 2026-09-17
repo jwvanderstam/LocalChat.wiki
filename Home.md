@@ -65,6 +65,18 @@ Feel free to contribute via the [improvement feedback form](https://github.com/j
 
 ***
 
+## A second job: a deployment test bed
+
+Since September 2026 LocalChat is also the **test application for deploying to
+Scaleway**, a European sovereign cloud provider — to see how the platform works with a
+real application rather than a hello-world, and whether a full deployment automation can
+be built easily. Phases 0 to 4 are done and scripted; each run deploys, verifies end to
+end and tears down (the first cost €0.13). The GPU is the one open decision. See
+[Scaleway deployment test](Scaleway-Deployment-Test), and the living documents it
+points at.
+
+***
+
 ## Where things stand
 
 This wiki is a front door, not a status board — a separate page describing the code drifts
@@ -78,6 +90,7 @@ review that changes the code changes them:
 | [PRODUCTION_PLAN](https://github.com/jwvanderstam/LocalChat/blob/main/docs/PRODUCTION_PLAN.md) | the hardening track and the eight exit criteria that gate feature work |
 | [LESSONS_LEARNED](https://github.com/jwvanderstam/LocalChat/blob/main/docs/LESSONS_LEARNED.md) | what went wrong, chronologically, and what changed as a result |
 | [docs/](https://github.com/jwvanderstam/LocalChat/tree/main/docs) | configuration, deployment, operations, schema, permissions |
+| [DEPLOYMENT_SCALEWAY](https://github.com/jwvanderstam/LocalChat/blob/main/docs/DEPLOYMENT_SCALEWAY.md) | the Scaleway test stack: decisions, costs, what is scripted, what is still unverified |
 
 The two assessment pages in this wiki are dated snapshots of how the project looked at a
 moment, kept for the record. Neither describes the current codebase.
